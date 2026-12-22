@@ -1,0 +1,106 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/backend"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/frontend"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/has-symbols"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/has-tostringtag"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/mime-db"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/math-intrinsics"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/asynckit"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/mime-types"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/dunder-proto"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/es-set-tostringtag"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/delayed-stream"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/axios"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/follow-redirects"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/get-intrinsic"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/es-define-property"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/combined-stream"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/form-data"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/es-errors"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/es-object-atoms"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/get-proto"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/proxy-from-env"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/gopd"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/call-bind-apply-helpers"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/hasown"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/node_modules/function-bind"
+    schedule:
+      interval: "daily"
