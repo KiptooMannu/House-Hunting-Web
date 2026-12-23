@@ -32,7 +32,7 @@
     "hono": "^4.12.12",
     "jsonwebtoken": "^9.0.3",
     "morgan": "^1.10.1",
-    "multer": "^2.1.1",
+    "multer": "^2.5.0",
     "multer-storage-cloudinary": "^4.0.0",
     "nodemon": "^3.1.14",
     "openai": "^6.34.0",
